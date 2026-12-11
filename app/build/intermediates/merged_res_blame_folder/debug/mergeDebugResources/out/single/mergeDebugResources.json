@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "com.example.tvlauncher.app-debug-13:/layout_item_app.xml.flat",
+        "source": "com.example.tvlauncher.app-main-15:/layout/item_app.xml"
+    },
+    {
+        "merged": "com.example.tvlauncher.app-debug-13:/drawable_scrim_bottom.xml.flat",
+        "source": "com.example.tvlauncher.app-main-15:/drawable/scrim_bottom.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_dock_bg.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\dock_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_scrim_bottom.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\scrim_bottom.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_tile_bg.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\tile_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\color_btn_text.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\color\\btn_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_item_bg.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\item_bg.xml"
+    },
+    {
+        "merged": "com.example.tvlauncher.app-debug-13:/drawable_ic_apps.xml.flat",
+        "source": "com.example.tvlauncher.app-main-15:/drawable/ic_apps.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_banner.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_ic_wifi.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\ic_wifi.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_ic_account.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\ic_account.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_focus_border.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\focus_border.xml"
+    },
+    {
+        "merged": "com.example.tvlauncher.app-debug-13:/layout_activity_main.xml.flat",
+        "source": "com.example.tvlauncher.app-main-15:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_tab_bg.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\tab_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_clock_bg.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\clock_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_btn_bg.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\btn_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\layout_item_app.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\layout\\item_app.xml"
+    },
+    {
+        "merged": "com.example.tvlauncher.app-debug-13:/drawable_scrim_top.xml.flat",
+        "source": "com.example.tvlauncher.app-main-15:/drawable/scrim_top.xml"
+    },
+    {
+        "merged": "com.example.tvlauncher.app-debug-13:/drawable_dock_bg.xml.flat",
+        "source": "com.example.tvlauncher.app-main-15:/drawable/dock_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-debug-13:\\drawable_scrim_top.xml.flat",
+        "source": "C:\\Users\\abcde\\.gradle\\daemon\\9.0-milestone-1\\com.example.tvlauncher.app-main-15:\\drawable\\scrim_top.xml"
+    }
+]

@@ -1,0 +1,4 @@
+com.example.tvlauncher.test.app-androidTest-0 C:\Users\abcde\Desktop\TvLauncher\app\build\generated\res\resValues\androidTest\debug
+com.example.tvlauncher.test.app-mergeDebugAndroidTestResources-1 C:\Users\abcde\Desktop\TvLauncher\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.tvlauncher.test.app-mergeDebugAndroidTestResources-2 C:\Users\abcde\Desktop\TvLauncher\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.tvlauncher.test.app-debugAndroidTest-3 C:\Users\abcde\Desktop\TvLauncher\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

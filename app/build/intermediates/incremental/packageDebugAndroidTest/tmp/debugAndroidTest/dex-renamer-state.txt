@@ -1,0 +1,4 @@
+#Fri Dec 11 00:37:54 TRT 2026
+base.0=C\:\\Users\\abcde\\Desktop\\TvLauncher\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

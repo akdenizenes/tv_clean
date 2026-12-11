@@ -1,0 +1,16 @@
+com.example.tvlauncher.app-customview-poolingcontainer-1.0.0-0 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\026931ac0961ad4d20337aa632d4908a\transformed\customview-poolingcontainer-1.0.0\res
+com.example.tvlauncher.app-lifecycle-runtime-2.6.2-1 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\36f350ffd92d57b0f6d44b8b455024f7\transformed\lifecycle-runtime-2.6.2\res
+com.example.tvlauncher.app-core-ktx-1.13.1-2 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\767b67822d890de5e316b686d641182b\transformed\core-ktx-1.13.1\res
+com.example.tvlauncher.app-core-runtime-2.2.0-3 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\7cdc6fb3328522216739ceb15d36acb8\transformed\core-runtime-2.2.0\res
+com.example.tvlauncher.app-startup-runtime-1.1.1-4 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\894c21c52da33fa9d858ed52031955b0\transformed\startup-runtime-1.1.1\res
+com.example.tvlauncher.app-core-1.13.1-5 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\9c95af8a3d8e23b4851e56a1d877f495\transformed\core-1.13.1\res
+com.example.tvlauncher.app-recyclerview-1.3.2-6 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\e40e3e33f5d43512d82731781e91f293\transformed\recyclerview-1.3.2\res
+com.example.tvlauncher.app-profileinstaller-1.3.0-7 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\e9e48fa0d1ef2c0d48e8475aed209135\transformed\profileinstaller-1.3.0\res
+com.example.tvlauncher.app-annotation-experimental-1.4.0-8 C:\Users\abcde\.gradle\caches\9.0-milestone-1\transforms\f56824352ee741165c76288aeb2ecbb4\transformed\annotation-experimental-1.4.0\res
+com.example.tvlauncher.app-pngs-9 C:\Users\abcde\Desktop\TvLauncher\app\build\generated\res\pngs\debug
+com.example.tvlauncher.app-resValues-10 C:\Users\abcde\Desktop\TvLauncher\app\build\generated\res\resValues\debug
+com.example.tvlauncher.app-packageDebugResources-11 C:\Users\abcde\Desktop\TvLauncher\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.tvlauncher.app-packageDebugResources-12 C:\Users\abcde\Desktop\TvLauncher\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.tvlauncher.app-debug-13 C:\Users\abcde\Desktop\TvLauncher\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.tvlauncher.app-debug-14 C:\Users\abcde\Desktop\TvLauncher\app\src\debug\res
+com.example.tvlauncher.app-main-15 C:\Users\abcde\Desktop\TvLauncher\app\src\main\res

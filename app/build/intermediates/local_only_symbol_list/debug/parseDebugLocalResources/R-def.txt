@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color btn_text
+drawable banner
+drawable btn_bg
+drawable clock_bg
+drawable dock_bg
+drawable focus_border
+drawable ic_account
+drawable ic_apps
+drawable ic_settings
+drawable ic_wifi
+drawable item_bg
+drawable scrim_bottom
+drawable scrim_top
+drawable tab_bg
+drawable tile_bg
+id all_apps
+id btn_account
+id btn_settings
+id btn_wifi
+id clock
+id date
+id dock
+id greeting
+id icon
+id label
+id wallpaper
+layout activity_main
+layout item_app
+style AppTheme

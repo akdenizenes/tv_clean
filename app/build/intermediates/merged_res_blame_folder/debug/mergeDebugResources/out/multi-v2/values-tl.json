@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.tvlauncher.app-mergeDebugResources-11:/values-tl/values-tl.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\abcde\\.gradle\\caches\\9.0-milestone-1\\transforms\\9c95af8a3d8e23b4851e56a1d877f495\\transformed\\core-1.13.1\\res\\values-tl\\values-tl.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,152,254,355,452,559,667,789",
+                        "endColumns": "96,101,100,96,106,107,121,100",
+                        "endOffsets": "147,249,350,447,554,662,784,885"
+                    }
+                }
+            ]
+        }
+    ]
+}
